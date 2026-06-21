@@ -3,5 +3,5 @@
 @import "tailwindcss";
 
 @theme {
-  --font-h1: "Libre Baskerville", serif;
+  --font-letras: "Libre Baskerville", serif;
 }
